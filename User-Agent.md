@@ -6,14 +6,19 @@ FeedHQ is an open-source (BSD-licensed) web-based feed reader. It is built with 
 
 ## What kind of traffic does FeedHQ generate?
 
-FeedHQ does two things:
+FeedHQ does a couple of things:
 
 * It polls your Atom or RSS feeds for updates
 * In some cases, it makes `HEAD` requests to your articles
+* It tries to fetch your site's favicon
 
 You should see two kinds of `User-Agent`s in your logs. The feed fetcher itself:
 
 `FeedHQ/0.X.Y +https://github.org/feedhq/feedhq (1 subscriber) - https://github.com/feedhq/feedhq/wiki/User-Agent`
+
+The favicon fetcher (you shouldn't see it often):
+
+`FeedHQ/0.X.Y +https://github.com/feedhq/feedhq (favicon fetcher) - https://github.com/feedhq/feedhq/wiki/User-Agent`
 
 And you might see this one, the link checker:
 
