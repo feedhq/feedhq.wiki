@@ -20,6 +20,10 @@ The favicon fetcher (you shouldn't see it often):
 
 `FeedHQ/0.X.Y +https://github.com/feedhq/feedhq (favicon fetcher) - https://github.com/feedhq/feedhq/wiki/User-Agent`
 
+The feed checker (not often either). If your site failed more than 20 times, FeedHQ mutes it. The feed checker takes care of unmuting it in case it comes back online.
+
+`FeedHQ/0.X.Y +https://github.com/feedhq/feedhq (feed checker) - https://github.com/feedhq/feedhq/wiki/User-Agent`
+
 And you might see this one, the link checker:
 
 `FeedHQ/0.X.Y +https://github.org/feedhq/feedhq (link checker) - https://github.com/feedhq/feedhq/wiki/User-Agent`
