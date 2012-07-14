@@ -14,19 +14,19 @@ FeedHQ does a couple of things:
 
 You should see two kinds of `User-Agent`s in your logs. The feed fetcher itself:
 
-`FeedHQ/0.X.Y +https://github.org/feedhq/feedhq (1 subscriber) - https://github.com/feedhq/feedhq/wiki/User-Agent`
+`FeedHQ/0.X.Y (https://github.org/feedhq/feedhq; 1 subscriber; https://github.com/feedhq/feedhq/wiki/User-Agent)`
 
 The favicon fetcher (you shouldn't see it often):
 
-`FeedHQ/0.X.Y +https://github.com/feedhq/feedhq (favicon fetcher) - https://github.com/feedhq/feedhq/wiki/User-Agent`
+`FeedHQ/0.X.Y (https://github.com/feedhq/feedhq; favicon fetcher; https://github.com/feedhq/feedhq/wiki/User-Agent)`
 
 The feed checker (not often either). If your site failed more than 20 times, FeedHQ mutes it. The feed checker takes care of unmuting it in case it comes back online.
 
-`FeedHQ/0.X.Y +https://github.com/feedhq/feedhq (feed checker) - https://github.com/feedhq/feedhq/wiki/User-Agent`
+`FeedHQ/0.X.Y (https://github.com/feedhq/feedhq; feed checker; https://github.com/feedhq/feedhq/wiki/User-Agent)`
 
 And you might see this one, the link checker:
 
-`FeedHQ/0.X.Y +https://github.org/feedhq/feedhq (link checker) - https://github.com/feedhq/feedhq/wiki/User-Agent`
+`FeedHQ/0.X.Y (https://github.org/feedhq/feedhq; link checker; https://github.com/feedhq/feedhq/wiki/User-Agent)`
 
 Note that the link checker only makes `HEAD` requests to check that your links actually work. **It does not steal your content**. **You really don't want to ban the link checker** as it may cause harm to some of your subscribers.
 
