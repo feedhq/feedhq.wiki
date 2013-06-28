@@ -2,7 +2,7 @@ If you've arrived here, it's probably because you're seeing the FeedHQ User-Agen
 
 ## What is FeedHQ?
 
-FeedHQ is an open-source (BSD-licensed) web-based feed reader. It is built with readability and mobility in mind.
+FeedHQ is an open-source web-based feed reader. It is built with readability and mobility in mind.
 
 ## What kind of traffic does FeedHQ generate?
 
