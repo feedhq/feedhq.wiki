@@ -15,6 +15,10 @@ You should see three kinds of `User-Agent`s in your logs. The feed fetcher itsel
 
 `FeedHQ/X.Y.Z (https://github.org/feedhq/feedhq; 1 subscriber; https://github.com/feedhq/feedhq/wiki/fetcher; like FeedFetcher-Google)`
 
+The link checker, which makes HEAD requests to detect broken links:
+
+`FeedHQ/X.Y.Z (https://github.org/feedhq/feedhq; ping; https://github.com/feedhq/feedhq/wiki/fetcher; like FeedFetcher-Google)`
+
 The favicon fetcher (you shouldn't see it often):
 
 `FeedHQ/X.Y.Z (https://github.com/feedhq/feedhq; favicon fetcher; https://github.com/feedhq/feedhq/wiki/fetcher; like FeedFetcher-Google)`
