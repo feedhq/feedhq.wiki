@@ -11,7 +11,7 @@ FeedHQ does a couple of things:
 * It polls your Atom or RSS feeds for updates
 * It tries to fetch your site's favicon
 
-You should see three kinds of `User-Agent`s in your logs. The feed fetcher itself:
+You should see four kinds of `User-Agent`s in your logs. The feed fetcher itself:
 
 `FeedHQ/X.Y.Z (https://github.org/feedhq/feedhq; 1 subscriber; https://github.com/feedhq/feedhq/wiki/fetcher; like FeedFetcher-Google)`
 
